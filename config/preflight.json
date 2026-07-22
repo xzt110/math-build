@@ -1,0 +1,56 @@
+{
+  "required_files": [
+    "competition.json",
+    "requirements.txt",
+    "README.md",
+    "code/00_run_pipeline.py"
+  ],
+  "required_directories": [
+    "code",
+    "config",
+    "data/raw",
+    "data/processed",
+    "models",
+    "paper",
+    "references",
+    "results/automation",
+    "results/figures"
+  ],
+  "recommended_files": [
+    "paper/01_题目分析模板.md",
+    "paper/02_建模实验日志模板.md",
+    "paper/03_论文提纲模板.md"
+  ],
+  "required_project_fields": [
+    "project.name",
+    "project.mode"
+  ],
+  "raw_data": {
+    "path": "data/raw",
+    "require_nonempty": false
+  },
+  "security": {
+    "enabled": true,
+    "max_text_file_bytes": 1000000,
+    "forbidden_name_globs": [
+      ".env",
+      "*.pem",
+      "*.key",
+      "credentials*.json",
+      "secrets*.json"
+    ],
+    "allowed_names": [
+      ".env.example"
+    ],
+    "exclude_globs": [
+      "competitions/**"
+    ]
+  },
+  "submission": {
+    "paths": [],
+    "allowed_extensions": [],
+    "max_single_file_mb": null,
+    "max_total_mb": null,
+    "max_files": null
+  }
+}

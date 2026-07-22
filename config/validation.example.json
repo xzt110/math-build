@@ -1,0 +1,26 @@
+{
+  "cv_folds": 5,
+  "cv_repeats": 2,
+  "bootstrap_iterations": 300,
+  "forest_trees": 150,
+  "gates": {
+    "max_cv_coefficient_of_variation": 0.25,
+    "max_train_validation_gap": 0.30,
+    "max_holdout_degradation": 0.25,
+    "max_relative_bias": 0.10,
+    "min_innovation_improvement_pct": 2.0,
+    "max_constraint_violation_pct": 0.0
+  },
+  "prediction_bounds": {
+    "min": null,
+    "max": null
+  },
+  "outputs": {
+    "report_json": "results/model_validation.json",
+    "report_markdown": "results/model_validation.md",
+    "comparison_csv": "results/model_comparison.csv",
+    "folds_csv": "results/model_validation_folds.csv",
+    "predictions_csv": "results/model_validation_predictions.csv",
+    "model": "models/validated_best.joblib"
+  }
+}

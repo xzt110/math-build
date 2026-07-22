@@ -1,0 +1,62 @@
+{
+  "project": {
+    "name": "通用数学建模自动化模板",
+    "mode": "solo-72h"
+  },
+  "required_packages": [
+    "joblib",
+    "numpy",
+    "openpyxl",
+    "pandas",
+    "sklearn",
+    "xlrd"
+  ],
+  "stages": [
+    {
+      "id": "generic_data_audit",
+      "phase": "audit",
+      "enabled": true,
+      "description": "扫描原始 CSV/Excel 并生成只读数据体检",
+      "script": "code/01_generic_data_audit.py",
+      "inputs": ["data/raw"],
+      "outputs": [
+        "results/data_audit.xlsx",
+        "results/data_audit_summary.json"
+      ]
+    },
+    {
+      "id": "generic_baseline",
+      "phase": "model",
+      "enabled": false,
+      "description": "建立回归或分类经典基线",
+      "script": "code/02_generic_baseline.py",
+      "inputs": [
+        "data/processed/model_input.csv",
+        "config/modeling.json"
+      ],
+      "outputs": [
+        "results/baseline_metrics.json",
+        "results/baseline_predictions.csv",
+        "models/baseline_best.joblib"
+      ]
+    },
+    {
+      "id": "validate_and_innovate",
+      "phase": "model",
+      "enabled": false,
+      "description": "验证适用性并公平比较经典与创新模型",
+      "script": "code/03_validate_and_innovate.py",
+      "inputs": [
+        "data/processed/model_input.csv",
+        "config/modeling.json",
+        "config/validation.json"
+      ],
+      "outputs": [
+        "results/model_validation.json",
+        "results/model_validation.md",
+        "results/model_comparison.csv",
+        "models/validated_best.joblib"
+      ]
+    }
+  ]
+}

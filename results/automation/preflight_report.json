@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-07-22T17:04:02+08:00",
+  "project_root": ".",
+  "config": "config/preflight.json",
+  "strict": false,
+  "verdict": "PASS",
+  "summary": {
+    "PASS": 28,
+    "WARN": 3,
+    "FAIL": 0,
+    "INFO": 0
+  },
+  "checks": [
+    {
+      "check_id": "structure.required_files",
+      "status": "PASS",
+      "message": "必需文件存在：competition.json",
+      "path": "competition.json"
+    },
+    {
+      "check_id": "structure.required_files",
+      "status": "PASS",
+      "message": "必需文件存在：requirements.txt",
+      "path": "requirements.txt"
+    },
+    {
+      "check_id": "structure.required_files",
+      "status": "PASS",
+      "message": "必需文件存在：README.md",
+      "path": "README.md"
+    },
+    {
+      "check_id": "structure.required_files",
+      "status": "PASS",
+      "message": "必需文件存在：code/00_run_pipeline.py",
+      "path": "code/00_run_pipeline.py"
+    },
+    {
+      "check_id": "structure.required_directories",
+      "status": "PASS",
+      "message": "必需目录存在：code",
+      "path": "code"
+    },
+    {
+      "check_id": "structure.required_directories",
+      "status": "PASS",
+      "message": "必需目录存在：config",
+      "path": "config"
+    },
+    {
+      "check_id": "structure.required_directories",
+      "status": "PASS",
+      "message": "必需目录存在：data/raw",
+      "path": "data/raw"
+    },
+    {
+      "check_id": "structure.required_directories",
+      "status": "PASS",
+      "message": "必需目录存在：data/processed",
+      "path": "data/processed"
+    },
+    {
+      "check_id": "structure.required_directories",
+      "status": "PASS",
+      "message": "必需目录存在：models",
+      "path": "models"
+    },
+    {
+      "check_id": "structure.required_directories",
+      "status": "PASS",
+      "message": "必需目录存在：paper",
+      "path": "paper"
+    },
+    {
+      "check_id": "structure.required_directories",
+      "status": "PASS",
+      "message": "必需目录存在：references",
+      "path": "references"
+    },
+    {
+      "check_id": "structure.required_directories",
+      "status": "PASS",
+      "message": "必需目录存在：results/automation",
+      "path": "results/automation"
+    },
+    {
+      "check_id": "structure.required_directories",
+      "status": "PASS",
+      "message": "必需目录存在：results/figures",
+      "path": "results/figures"
+    },
+    {
+      "check_id": "structure.recommended_files",
+      "status": "PASS",
+      "message": "建议文件存在：paper/01_题目分析模板.md",
+      "path": "paper/01_题目分析模板.md"
+    },
+    {
+      "check_id": "structure.recommended_files",
+      "status": "PASS",
+      "message": "建议文件存在：paper/02_建模实验日志模板.md",
+      "path": "paper/02_建模实验日志模板.md"
+    },
+    {
+      "check_id": "structure.recommended_files",
+      "status": "PASS",
+      "message": "建议文件存在：paper/03_论文提纲模板.md",
+      "path": "paper/03_论文提纲模板.md"
+    },
+    {
+      "check_id": "competition.required_field",
+      "status": "PASS",
+      "message": "项目字段 project.name 已填写",
+      "path": "competition.json"
+    },
+    {
+      "check_id": "competition.required_field",
+      "status": "PASS",
+      "message": "项目字段 project.mode 已填写",
+      "path": "competition.json"
+    },
+    {
+      "check_id": "competition.deadline",
+      "status": "WARN",
+      "message": "尚未设置比赛截止时间。",
+      "path": "competition.json"
+    },
+    {
+      "check_id": "competition.stage_script",
+      "status": "PASS",
+      "message": "阶段 'generic_data_audit' 的脚本存在：code/01_generic_data_audit.py",
+      "path": "code/01_generic_data_audit.py"
+    },
+    {
+      "check_id": "competition.stage_script",
+      "status": "PASS",
+      "message": "阶段 'generic_baseline' 的脚本存在：code/02_generic_baseline.py",
+      "path": "code/02_generic_baseline.py"
+    },
+    {
+      "check_id": "competition.stage_script",
+      "status": "PASS",
+      "message": "阶段 'validate_and_innovate' 的脚本存在：code/03_validate_and_innovate.py",
+      "path": "code/03_validate_and_innovate.py"
+    },
+    {
+      "check_id": "environment.package",
+      "status": "PASS",
+      "message": "Python 依赖 joblib 可用",
+      "path": null
+    },
+    {
+      "check_id": "environment.package",
+      "status": "PASS",
+      "message": "Python 依赖 numpy 可用",
+      "path": null
+    },
+    {
+      "check_id": "environment.package",
+      "status": "PASS",
+      "message": "Python 依赖 openpyxl 可用",
+      "path": null
+    },
+    {
+      "check_id": "environment.package",
+      "status": "PASS",
+      "message": "Python 依赖 pandas 可用",
+      "path": null
+    },
+    {
+      "check_id": "environment.package",
+      "status": "PASS",
+      "message": "Python 依赖 sklearn 可用",
+      "path": null
+    },
+    {
+      "check_id": "environment.package",
+      "status": "PASS",
+      "message": "Python 依赖 xlrd 可用",
+      "path": null
+    },
+    {
+      "check_id": "data.raw",
+      "status": "WARN",
+      "message": "原始数据目录为空；模板演练可忽略，正式赛题必须放入原始附件。",
+      "path": "data/raw"
+    },
+    {
+      "check_id": "security.scan",
+      "status": "PASS",
+      "message": "已扫描 31 个文本文件，未发现常见密钥特征。",
+      "path": null
+    },
+    {
+      "check_id": "submission.rules",
+      "status": "WARN",
+      "message": "尚未配置最终提交物路径和赛事限制。",
+      "path": "config/preflight.json"
+    }
+  ]
+}

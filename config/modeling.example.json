@@ -1,0 +1,19 @@
+{
+  "input_file": "data/processed/model_input.csv",
+  "target": "TARGET_COLUMN",
+  "task_type": "regression",
+  "features": [],
+  "split": {
+    "strategy": "random",
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": false,
+    "time_column": null,
+    "group_column": null
+  },
+  "outputs": {
+    "metrics": "results/baseline_metrics.json",
+    "predictions": "results/baseline_predictions.csv",
+    "model": "models/baseline_best.joblib"
+  }
+}
